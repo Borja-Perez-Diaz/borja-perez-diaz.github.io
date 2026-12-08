@@ -55,8 +55,8 @@ tags:
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2512.10769
-- name: ADS
-  url: https://ui.adsabs.harvard.edu/abs/2026A&A...706A.289P
+- name: SciX (ADS)
+  url: https://scixplorer.org/abs/2026A&A...706A.289P
 - name: journal
   url: https://www.aanda.org/articles/aa/full_html/2026/02/aa55821-25/aa55821-25.html
 image:

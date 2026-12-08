@@ -48,8 +48,8 @@ tags:
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2506.14736
-- name: ADS
-  url: https://ui.adsabs.harvard.edu/abs/2025OJAp....851253P
+- name: SciX (ADS)
+  url: https://scixplorer.org/abs/2025OJAp....851253P
 - name: journal
   url: https://astro.theoj.org/article/151253-sulphur-abundances-in-star-forming-regions-from-optical-emission-lines-a-new-approach-based-on-photoionization-models-consistent-with-the-direct-meth
 image:

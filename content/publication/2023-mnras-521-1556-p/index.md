@@ -37,8 +37,8 @@ tags:
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2302.12560
-- name: ADS
-  url: https://ui.adsabs.harvard.edu/abs/2023MNRAS.521.1556P
+- name: SciX (ADS)
+  url: https://scixplorer.org/abs/2023MNRAS.521.1556P
 - name: journal
   url: https://academic.oup.com/mnras/article/521/1/1556/7068104?login=false
 url_dataset: https://cdsarc.cds.unistra.fr/viz-bin/cat/J/MNRAS/521/1556

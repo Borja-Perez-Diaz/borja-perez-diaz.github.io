@@ -42,8 +42,8 @@ tags:
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2403.02903
-- name: ADS
-  url: https://ui.adsabs.harvard.edu/abs/2024A&A...685A.168P
+- name: SciX (ADS)
+  url: https://scixplorer.org/abs/2024A&A...685A.168P
 - name: journal
   url: https://www.aanda.org/articles/aa/full_html/2024/05/aa48318-23/aa48318-23.html
 url_dataset: https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/685/A168

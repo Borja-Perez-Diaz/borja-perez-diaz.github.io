@@ -74,13 +74,13 @@ tags:
 - 'Galaxies: active'
 - 'Galaxies: ISM'
 - 'Galaxies: nuclei'
-- 'Galaxies: high-redshift'
-- 'Galaxies: LRD'
+- 'High-z: galaxies'
+- 'High-z: LRD'
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2512.15853
-- name: ADS
-  url: https://ui.adsabs.harvard.edu/abs/2026ApJ..1003...96B
+- name: SciX (ADS)
+  url: https://scixplorer.org/abs/2026ApJ..1003...96B
 - name: journal
   url: https://iopscience.iop.org/article/10.3847/1538-4357/ae5d2c
 url_dataset: ''

@@ -40,8 +40,8 @@ tags:
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2306.14843
-- name: ADS
-  url: https://ui.adsabs.harvard.edu/abs/2024NatAs...8..368P
+- name: SciX (ADS)
+  url: https://scixplorer.org/abs/2024NatAs...8..368P
 - name: journal
   url: https://www.nature.com/articles/s41550-023-02171-x
 url_dataset: https://cdsarc.cds.unistra.fr/viz-bin/cat/J/other/NatAs/8.368

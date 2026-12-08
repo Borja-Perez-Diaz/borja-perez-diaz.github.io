@@ -29,7 +29,7 @@ tags:
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2604.06305
-- name: ADS
+- name: SciX (ADS)
   url: https://scixplorer.org/abs/2026A%2526A...714A.139F
 - name: journal
   url: https://www.aanda.org/articles/aa/full_html/2026/10/aa59854-26/aa59854-26.html

@@ -46,7 +46,7 @@ tags:
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2606.06575
-- name: ADS
+- name: SciX (ADS)
   url: https://scixplorer.org/abs/2026A%2526A...714A.463G
 - name: journal
   url: https://www.aanda.org/articles/aa/full_html/2026/10/aa61289-26/aa61289-26.html

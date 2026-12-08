@@ -41,8 +41,8 @@ tags:
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2202.00353
-- name: ADS
-  url: https://ui.adsabs.harvard.edu/abs/2022MNRAS.512.4003M
+- name: SciX (ADS)
+  url: https://scixplorer.org/abs/2022MNRAS.512.4003M
 - name: journal
   url: https://academic.oup.com/mnras/article/512/3/4003/6527589?login=false
 url_dataset: ''

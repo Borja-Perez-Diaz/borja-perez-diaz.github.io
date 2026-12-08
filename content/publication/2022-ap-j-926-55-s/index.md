@@ -49,8 +49,8 @@ tags:
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2111.04434
-- name: ADS
-  url: https://ui.adsabs.harvard.edu/abs/2022ApJ...926...55S
+- name: SciX (ADS)
+  url: https://scixplorer.org/abs/2022ApJ...926...55S
 - name: journal
   url: https://iopscience.iop.org/article/10.3847/1538-4357/ac37b7
 url_dataset: https://archives.esac.esa.int/hsa/whsa/?ACTION=PUBLICATION&ID=2022ApJ...926...55S

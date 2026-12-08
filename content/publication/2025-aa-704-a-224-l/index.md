@@ -27,8 +27,8 @@ tags:
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2412.08327
-- name: ADS
-  url: https://ui.adsabs.harvard.edu/abs/2025A&A...704A.224L
+- name: SciX (ADS)
+  url: https://scixplorer.org/abs/2025A&A...704A.224L
 - name: journal
   url: https://www.aanda.org/articles/aa/full_html/2025/12/aa53413-24/aa53413-24.html
 image:

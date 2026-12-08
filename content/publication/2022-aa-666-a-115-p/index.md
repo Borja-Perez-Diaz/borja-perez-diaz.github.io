@@ -49,8 +49,8 @@ tags:
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2207.08718
-- name: ADS
-  url: https://ui.adsabs.harvard.edu/abs/2022A&A...666A.115P
+- name: SciX (ADS)
+  url: https://scixplorer.org/abs/2022A&A...666A.115P
 - name: journal
   url: https://www.aanda.org/articles/aa/full_html/2022/10/aa43602-22/aa43602-22.html
 url_dataset: https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/666/A115

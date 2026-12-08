@@ -35,14 +35,14 @@ tags:
 - 'Stars: massive'
 - 'Stars: Population II'
 - 'Stars: Population III'
-- 'Galaxy: abundances'
+- 'Galaxies: abundances'
 - 'Galaxies: starburst'
 - 'Galaxies: luminosity function'
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2402.13240
-- name: ADS
-  url: https://ui.adsabs.harvard.edu/abs/2024A&A...685A..81G
+- name: SciX (ADS)
+  url: https://scixplorer.org/abs/2024A&A...685A..81G
 - name: journal
   url: https://www.aanda.org/articles/aa/full_html/2024/05/aa48231-23/aa48231-23.html
 url_dataset: ''

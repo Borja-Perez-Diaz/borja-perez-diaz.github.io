@@ -49,8 +49,8 @@ tags:
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2401.09765
-- name: ADS
-  url: https://ui.adsabs.harvard.edu/abs/2024A&A...684A..40P
+- name: SciX (ADS)
+  url: https://scixplorer.org/abs/2024A&A...684A..40P
 - name: journal
   url: https://www.aanda.org/articles/aa/full_html/2024/04/aa48089-23/aa48089-23.html
 url_dataset: ''

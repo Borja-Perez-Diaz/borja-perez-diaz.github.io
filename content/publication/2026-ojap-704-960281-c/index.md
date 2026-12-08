@@ -68,15 +68,14 @@ abstract: ' An accurate characterisation of the physical properties of galaxies 
         fail to reproduce the observed HeII emission, making an
         additional hard ionising component unavoidable.'
 tags:
-- Astrophysics of Galaxies
-- 'galaxies: abundances'
-- 'high-z: galaxies'
-- 'high-z: abundances'
+- 'Galaxies: abundances'
+- 'High-z: galaxies'
+- 'High-z: abundances'
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2512.08490v2
-- name: ADS
-  url: https://ui.adsabs.harvard.edu/abs/2026OJAp....960281C/exportcitation
+- name: SciX (ADS)
+  url: https://scixplorer.org/abs/2026OJAp....960281C
 - name: journ
   url: https://astro.theoj.org/article/160281-investigating-ionising-sources-and-the-complex-interstellar-medium-of-ghz2-at-z-12-3
 image:
