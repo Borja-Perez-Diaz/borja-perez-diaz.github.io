@@ -1,5 +1,5 @@
 ---
-title: Estallidos
+title: Estallidos-8
 date: 2023-09-01
 
 summary: "A coordinated research project studying the formation and evolution of starbursts and their impact on galaxies."
@@ -37,6 +37,10 @@ observing_programmes:
     programme_id: "Development of the instrumentation"
     instrument: "MOSAIC"
     url: ""
+    
+links:
+  - name: "Official ESTALLIDOS website"
+    url: "https://research.iac.es/proyecto/estallidos2/"
 ---
 {{< project-highlights >}}
 
