@@ -37,10 +37,6 @@ observing_programmes:
     programme_id: "Development of the instrumentation"
     instrument: "MOSAIC"
     url: ""
-
-links:
-  - name: "Official ESTALLIDOS website"
-    url: "https://research.iac.es/proyecto/estallidos2/"
 ---
 {{< project-highlights >}}
 
