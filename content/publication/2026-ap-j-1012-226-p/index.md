@@ -67,8 +67,8 @@ authors:
 - Christopher N. A. Willmer
 - L. Y. Aaron Yung
 - Yongda Zhu
-date: '2026-12-1'
-publishDate: '2026-12-1T10:30:00Z'
+date: '2026-12-01'
+publishDate: '2026-12-01T10:30:00Z'
 publication_types:
 - article-journal
 publication: '*The Astrophysical Journal*'
