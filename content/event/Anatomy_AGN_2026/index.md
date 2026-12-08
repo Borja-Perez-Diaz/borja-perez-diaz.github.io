@@ -1,7 +1,7 @@
 ---
-title: Heavy elements in motion: Probing AGN outflows in the JWST era
+title: 'Heavy elements in motion: Probing AGN outflows in the JWST era'
 
-event: Anatomy of AGN: How can we probe the geometry and kinematics of AGN outflows with JWST?
+event: 'Anatomy of AGN - How can we probe the geometry and kinematics of AGN outflows with JWST?'
 event_url: https://www.cosmos.esa.int/web/anatomy-of-agn
 
 location: Centro Europeo de Astronomía Espacial (ESAC)
@@ -22,7 +22,7 @@ date_end: '2026-11-12'
 all_day: true
 
 # Schedule page publish date (NOT talk date).
-publishDate: '2026-07-20'
+publishDate: '2026-11-13'
 
 authors:
   - admin
