@@ -1,155 +1,103 @@
-/* =========================================
-   PROJECT PORTFOLIO
-   ========================================= */
+/* Main metadata container */
 
-.project-highlights {
-    margin: 2rem 0 2.5rem;
+.project-meta-section {
+  display: grid;
+  grid-template-columns: minmax(150px, 0.8fr) minmax(0, 2fr);
+  column-gap: 2rem;
+  padding: 1.1rem 0;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.25);
+}
+
+/* Category column */
+
+.project-meta-category {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+/* Metadata column */
+
+.project-meta-details {
+  min-width: 0;
+}
+
+/* Individual metadata rows */
+
+.project-meta-row {
+  display: grid;
+  grid-template-columns: minmax(125px, 0.8fr) minmax(0, 2fr);
+  column-gap: 1.5rem;
+  padding: 0.25rem 0;
+  line-height: 1.55;
+}
+
+.project-meta-label {
+  font-weight: 500;
+  text-align: left;
+}
+
+.project-meta-value {
+  text-align: left;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* Contributions */
+
+.project-contributions {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.project-contributions li {
+  margin: 0.15rem 0;
+}
+
+/* Separate associated programmes */
+
+.project-programme {
+  padding: 0.35rem 0;
+}
+
+.project-programme + .project-programme {
+  margin-top: 0.5rem;
+  padding-top: 0.75rem;
+  border-top: 1px dashed rgba(128, 128, 128, 0.3);
 }
 
 /* Project status */
 
 .project-status {
-    display: inline-block;
-    padding: 5px 12px;
-    margin-bottom: 15px;
-    border-radius: 20px;
-    background: #e4f3e9;
-    color: #26734d;
-    font-size: 0.75rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-}
-
-/* Project information */
-
-.project-info-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 14px;
-    margin: 20px 0 25px;
-}
-
-.project-info-item {
-    padding: 18px;
-    border: 1px solid rgba(100, 120, 140, 0.2);
-    border-radius: 12px;
-    background: rgba(120, 140, 160, 0.06);
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-}
-
-.project-info-label {
-    font-size: 0.72rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    opacity: 0.65;
-}
-
-.project-info-value {
-    font-size: 1.05rem;
-    font-weight: 600;
-}
-
-/* My role */
-
-.project-role {
-    margin: 25px 0;
-    padding: 20px 22px;
-    border-left: 4px solid #3182ce;
-    border-radius: 8px;
-    background: rgba(49, 130, 206, 0.07);
-}
-
-.project-role h3 {
-    margin-top: 0;
-}
-
-.project-role-position {
-    font-size: 1.05rem;
-    font-weight: 700;
-}
-
-/* Keyword badges */
-
-.project-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-top: 12px;
-}
-
-.project-tag {
-    display: inline-block;
-    padding: 6px 12px;
-    border-radius: 20px;
-    background: rgba(49, 130, 206, 0.12);
-    font-size: 0.82rem;
-    font-weight: 600;
-    text-decoration: none;
-}
-
-/* Observing programmes */
-
-.project-observations {
-    margin: 25px 0;
-}
-
-.project-observations h3 {
-    margin-bottom: 12px;
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  padding: 0.2rem 0.65rem;
+  border: 1px solid rgba(128, 128, 128, 0.4);
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 600;
 }
 
 /* External links */
 
 .project-resources {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-top: 25px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  margin-top: 1.25rem;
 }
 
-.project-resource-button {
-    display: inline-block;
-    padding: 9px 16px;
-    border-radius: 7px;
-    background: #3182ce;
-    color: white !important;
-    font-size: 0.85rem;
-    font-weight: 600;
-    text-decoration: none !important;
+/* Mobile layout */
+
+@media (max-width: 650px) {
+  .project-meta-section {
+    grid-template-columns: 1fr;
+    row-gap: 0.65rem;
+  }
+
+  .project-meta-row {
+    grid-template-columns: minmax(110px, 0.8fr) minmax(0, 1.5fr);
+    column-gap: 0.75rem;
+  }
 }
-
-.project-resource-button:hover {
-    background: #2463a5;
-}
-
-/* Dark mode */
-
-.dark .project-info-item {
-    background: rgba(255, 255, 255, 0.04);
-    border-color: rgba(255, 255, 255, 0.12);
-}
-
-.dark .project-role {
-    background: rgba(49, 130, 206, 0.13);
-}
-
-.dark .project-tag {
-    background: rgba(49, 130, 206, 0.2);
-}
-
-/* Responsive design */
-
-@media (max-width: 768px) {
-    .project-info-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
-@media (max-width: 480px) {
-    .project-info-grid {
-        grid-template-columns: 1fr;
-    }
-} 

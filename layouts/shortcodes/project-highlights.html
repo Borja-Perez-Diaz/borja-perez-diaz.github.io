@@ -1,145 +1,140 @@
-{{ $p := .Page.Params }}
+{{- with .Page.Params.project_status }}
+  <div class="project-status">
+    {{ . | humanize }}
+  </div>
+{{- end }}
 
-<div class="project-highlights">
+{{/* Project information */}}
+{{- with .Page.Params.project_info }}
+<section class="project-meta-section">
+  <h2 class="project-meta-category">Project information</h2>
+  <div class="project-meta-details">
+    {{- range $key, $value := . }}
+      <div class="project-meta-row">
+        <div class="project-meta-label">{{ $key | humanize }}</div>
+        <div class="project-meta-value">
+          {{- if reflect.IsSlice $value }}
+            {{ delimit $value ", " }}
+          {{- else }}
+            {{ $value }}
+          {{- end }}
+        </div>
+      </div>
+    {{- end }}
+  </div>
+</section>
+{{- end }}
 
-  {{ with $p.project_status }}
-    <span class="project-status">
-      {{ . | humanize }}
-    </span>
-  {{ end }}
+{{/* Observing information, when the project itself is an observing programme */}}
+{{- with .Page.Params.observing_info }}
+<section class="project-meta-section">
+  <h2 class="project-meta-category">Observing programme</h2>
+  <div class="project-meta-details">
+    {{- range $key, $value := . }}
+      <div class="project-meta-row">
+        <div class="project-meta-label">{{ $key | humanize }}</div>
+        <div class="project-meta-value">
+          {{- if reflect.IsSlice $value }}
+            {{ delimit $value ", " }}
+          {{- else }}
+            {{ $value }}
+          {{- end }}
+        </div>
+      </div>
+    {{- end }}
+  </div>
+</section>
+{{- end }}
 
-  {{/* Select information according to project type */}}
+{{/* Software information */}}
+{{- with .Page.Params.software_info }}
+<section class="project-meta-section">
+  <h2 class="project-meta-category">Software information</h2>
+  <div class="project-meta-details">
+    {{- range $key, $value := . }}
+      <div class="project-meta-row">
+        <div class="project-meta-label">{{ $key | humanize }}</div>
+        <div class="project-meta-value">
+          {{- if reflect.IsSlice $value }}
+            {{ delimit $value ", " }}
+          {{- else }}
+            {{ $value }}
+          {{- end }}
+        </div>
+      </div>
+    {{- end }}
+  </div>
+</section>
+{{- end }}
 
-  {{ $info := $p.project_info }}
+{{/* Your role */}}
+{{- with .Page.Params.my_role }}
+<section class="project-meta-section">
+  <h2 class="project-meta-category">My role</h2>
+  <div class="project-meta-details">
 
-  {{ if eq $p.project_type "observational" }}
-    {{ $info = $p.observing_info }}
-  {{ else if eq $p.project_type "software" }}
-    {{ $info = $p.software_info }}
-  {{ end }}
+    {{- with .position }}
+    <div class="project-meta-row">
+      <div class="project-meta-label">Position</div>
+      <div class="project-meta-value">{{ . }}</div>
+    </div>
+    {{- end }}
 
-  {{ with $info }}
+    {{- with .contributions }}
+    <div class="project-meta-row">
+      <div class="project-meta-label">Contributions</div>
+      <div class="project-meta-value">
+        <ul class="project-contributions">
+          {{- range . }}
+          <li>{{ . }}</li>
+          {{- end }}
+        </ul>
+      </div>
+    </div>
+    {{- end }}
 
-    <h3>Project information</h3>
+  </div>
+</section>
+{{- end }}
 
-    <div class="project-info-grid">
+{{/* Associated observing programmes */}}
+{{- with .Page.Params.observing_programmes }}
+<section class="project-meta-section">
+  <h2 class="project-meta-category">Associated programmes</h2>
+  <div class="project-meta-details">
 
-      {{ range $key, $value := . }}
-
-        {{ if $value }}
-
-          <div class="project-info-item">
-
-            <span class="project-info-label">
-              {{ $key | humanize }}
-            </span>
-
-            <span class="project-info-value">
-              {{ if reflect.IsSlice $value }}
+    {{- range $index, $programme := . }}
+      <div class="project-programme">
+        {{- range $key, $value := $programme }}
+          <div class="project-meta-row">
+            <div class="project-meta-label">{{ $key | humanize }}</div>
+            <div class="project-meta-value">
+              {{- if reflect.IsSlice $value }}
                 {{ delimit $value ", " }}
-              {{ else }}
-                {{ $value }}
-              {{ end }}
-            </span>
-
+              {{- else }}
+                {{- if and (eq $key "url") $value }}
+                  <a href="{{ $value }}" target="_blank" rel="noopener">{{ $value }}</a>
+                {{- else }}
+                  {{ $value }}
+                {{- end }}
+              {{- end }}
+            </div>
           </div>
-
-        {{ end }}
-
-      {{ end }}
-
-    </div>
-
-  {{ end }}
-
-  {{/* Personal contribution */}}
-
-  {{ with $p.my_role }}
-
-    <div class="project-role">
-
-      <h3>My role</h3>
-
-      <div class="project-role-position">
-        {{ .position }}
+        {{- end }}
       </div>
+    {{- end }}
 
-      <div class="project-tags">
+  </div>
+</section>
+{{- end }}
 
-        {{ range .contributions }}
-
-          <span class="project-tag">
-            {{ . }}
-          </span>
-
-        {{ end }}
-
-      </div>
-
-    </div>
-
-  {{ end }}
-
-  {{/* Associated observing programmes */}}
-
-  {{ with $p.observing_programmes }}
-
-    <div class="project-observations">
-
-      <h3>Associated observing programmes</h3>
-
-      <div class="project-tags">
-
-        {{ range . }}
-
-          {{ if .url }}
-
-            <a class="project-tag"
-               href="{{ .url }}"
-               target="_blank"
-               rel="noopener">
-
-              {{ .telescope }} · {{ .programme_id }}
-
-            </a>
-
-          {{ else }}
-
-            <span class="project-tag">
-              {{ .telescope }} · {{ .programme_id }}
-            </span>
-
-          {{ end }}
-
-        {{ end }}
-
-      </div>
-
-    </div>
-
-  {{ end }}
-
-  {{/* External resources */}}
-
-  {{ with $p.links }}
-
-    <div class="project-resources">
-
-      {{ range . }}
-
-        <a class="project-resource-button"
-           href="{{ .url }}"
-           target="_blank"
-           rel="noopener">
-
-          {{ .name }} →
-
-        </a>
-
-      {{ end }}
-
-    </div>
-
-  {{ end }}
-
+{{/* External project links */}}
+{{- with .Page.Params.links }}
+<div class="project-resources">
+  {{- range . }}
+    <a href="{{ .url }}" target="_blank" rel="noopener">
+      {{ .name }} →
+    </a>
+  {{- end }}
 </div>
+{{- end }}
