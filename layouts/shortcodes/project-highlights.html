@@ -19,3 +19,127 @@
   {{ end }}
 
   {{ with $info }}
+
+    <h3>Project information</h3>
+
+    <div class="project-info-grid">
+
+      {{ range $key, $value := . }}
+
+        {{ if $value }}
+
+          <div class="project-info-item">
+
+            <span class="project-info-label">
+              {{ $key | humanize }}
+            </span>
+
+            <span class="project-info-value">
+              {{ if reflect.IsSlice $value }}
+                {{ delimit $value ", " }}
+              {{ else }}
+                {{ $value }}
+              {{ end }}
+            </span>
+
+          </div>
+
+        {{ end }}
+
+      {{ end }}
+
+    </div>
+
+  {{ end }}
+
+  {{/* Personal contribution */}}
+
+  {{ with $p.my_role }}
+
+    <div class="project-role">
+
+      <h3>My role</h3>
+
+      <div class="project-role-position">
+        {{ .position }}
+      </div>
+
+      <div class="project-tags">
+
+        {{ range .contributions }}
+
+          <span class="project-tag">
+            {{ . }}
+          </span>
+
+        {{ end }}
+
+      </div>
+
+    </div>
+
+  {{ end }}
+
+  {{/* Associated observing programmes */}}
+
+  {{ with $p.observing_programmes }}
+
+    <div class="project-observations">
+
+      <h3>Associated observing programmes</h3>
+
+      <div class="project-tags">
+
+        {{ range . }}
+
+          {{ if .url }}
+
+            <a class="project-tag"
+               href="{{ .url }}"
+               target="_blank"
+               rel="noopener">
+
+              {{ .telescope }} · {{ .programme_id }}
+
+            </a>
+
+          {{ else }}
+
+            <span class="project-tag">
+              {{ .telescope }} · {{ .programme_id }}
+            </span>
+
+          {{ end }}
+
+        {{ end }}
+
+      </div>
+
+    </div>
+
+  {{ end }}
+
+  {{/* External resources */}}
+
+  {{ with $p.links }}
+
+    <div class="project-resources">
+
+      {{ range . }}
+
+        <a class="project-resource-button"
+           href="{{ .url }}"
+           target="_blank"
+           rel="noopener">
+
+          {{ .name }} →
+
+        </a>
+
+      {{ end }}
+
+    </div>
+
+  {{ end }}
+
+</div>
