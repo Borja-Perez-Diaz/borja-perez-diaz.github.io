@@ -85,3 +85,17 @@
     grid-template-columns: 35% minmax(0, 65%);
   }
 }
+
+.prose {
+    font-family: inherit;
+    font-size: 16px;
+    line-height: 1.8;
+    color: rgb(203, 213, 225);
+}
+
+.prose p,
+.prose li {
+    font-size: inherit;
+    line-height: inherit;
+    color: inherit;
+}
