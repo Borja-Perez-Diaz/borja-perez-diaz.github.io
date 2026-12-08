@@ -1,76 +1,30 @@
-{{- with .Page.Params.project_status }}
-  <div class="project-status">
-    {{ . | humanize }}
-  </div>
-{{- end }}
+{{- $page := .Page }}
 
 {{/* Project information */}}
-{{- with .Page.Params.project_info }}
-<section class="project-meta-section">
-  <h2 class="project-meta-category">Project information</h2>
+{{- with $page.Params.project_info }}
+<div class="project-meta-section">
+  <div class="project-meta-category">Project information</div>
   <div class="project-meta-details">
     {{- range $key, $value := . }}
-      <div class="project-meta-row">
-        <div class="project-meta-label">{{ $key | humanize }}</div>
-        <div class="project-meta-value">
-          {{- if reflect.IsSlice $value }}
-            {{ delimit $value ", " }}
-          {{- else }}
-            {{ $value }}
-          {{- end }}
-        </div>
+    <div class="project-meta-row">
+      <div class="project-meta-label">{{ $key | humanize }}</div>
+      <div class="project-meta-value">
+        {{- if reflect.IsSlice $value }}
+          {{ delimit $value ", " }}
+        {{- else }}
+          {{ $value }}
+        {{- end }}
       </div>
+    </div>
     {{- end }}
   </div>
-</section>
+</div>
 {{- end }}
 
-{{/* Observing information, when the project itself is an observing programme */}}
-{{- with .Page.Params.observing_info }}
-<section class="project-meta-section">
-  <h2 class="project-meta-category">Observing programme</h2>
-  <div class="project-meta-details">
-    {{- range $key, $value := . }}
-      <div class="project-meta-row">
-        <div class="project-meta-label">{{ $key | humanize }}</div>
-        <div class="project-meta-value">
-          {{- if reflect.IsSlice $value }}
-            {{ delimit $value ", " }}
-          {{- else }}
-            {{ $value }}
-          {{- end }}
-        </div>
-      </div>
-    {{- end }}
-  </div>
-</section>
-{{- end }}
-
-{{/* Software information */}}
-{{- with .Page.Params.software_info }}
-<section class="project-meta-section">
-  <h2 class="project-meta-category">Software information</h2>
-  <div class="project-meta-details">
-    {{- range $key, $value := . }}
-      <div class="project-meta-row">
-        <div class="project-meta-label">{{ $key | humanize }}</div>
-        <div class="project-meta-value">
-          {{- if reflect.IsSlice $value }}
-            {{ delimit $value ", " }}
-          {{- else }}
-            {{ $value }}
-          {{- end }}
-        </div>
-      </div>
-    {{- end }}
-  </div>
-</section>
-{{- end }}
-
-{{/* Your role */}}
-{{- with .Page.Params.my_role }}
-<section class="project-meta-section">
-  <h2 class="project-meta-category">My role</h2>
+{{/* My role */}}
+{{- with $page.Params.my_role }}
+<div class="project-meta-section">
+  <div class="project-meta-category">My role</div>
   <div class="project-meta-details">
 
     {{- with .position }}
@@ -84,57 +38,86 @@
     <div class="project-meta-row">
       <div class="project-meta-label">Contributions</div>
       <div class="project-meta-value">
-        <ul class="project-contributions">
-          {{- range . }}
-          <li>{{ . }}</li>
-          {{- end }}
-        </ul>
+        {{ delimit . "; " }}
       </div>
     </div>
     {{- end }}
 
   </div>
-</section>
+</div>
 {{- end }}
 
 {{/* Associated observing programmes */}}
-{{- with .Page.Params.observing_programmes }}
-<section class="project-meta-section">
-  <h2 class="project-meta-category">Associated programmes</h2>
+{{- with $page.Params.observing_programmes }}
+<div class="project-meta-section">
+  <div class="project-meta-category">Associated programmes</div>
   <div class="project-meta-details">
 
-    {{- range $index, $programme := . }}
-      <div class="project-programme">
-        {{- range $key, $value := $programme }}
-          <div class="project-meta-row">
-            <div class="project-meta-label">{{ $key | humanize }}</div>
-            <div class="project-meta-value">
-              {{- if reflect.IsSlice $value }}
-                {{ delimit $value ", " }}
-              {{- else }}
-                {{- if and (eq $key "url") $value }}
-                  <a href="{{ $value }}" target="_blank" rel="noopener">{{ $value }}</a>
-                {{- else }}
-                  {{ $value }}
-                {{- end }}
-              {{- end }}
-            </div>
-          </div>
-        {{- end }}
+    {{- range . }}
+      {{- $programme := . }}
+      {{- range $key, $value := $programme }}
+      <div class="project-meta-row">
+        <div class="project-meta-label">{{ $key | humanize }}</div>
+        <div class="project-meta-value">
+          {{- if reflect.IsSlice $value }}
+            {{ delimit $value ", " }}
+          {{- else }}
+            {{- if and (eq $key "url") $value }}
+              <a href="{{ $value }}" target="_blank" rel="noopener">Link</a>
+            {{- else }}
+              {{ $value }}
+            {{- end }}
+          {{- end }}
+        </div>
       </div>
+      {{- end }}
     {{- end }}
 
   </div>
-</section>
+</div>
 {{- end }}
 
-{{/* External project links */}}
-{{- with .Page.Params.links }}
+{{/* Observing information */}}
+{{- with $page.Params.observing_info }}
+<div class="project-meta-section">
+  <div class="project-meta-category">Observing programme</div>
+  <div class="project-meta-details">
+    {{- range $key, $value := . }}
+    <div class="project-meta-row">
+      <div class="project-meta-label">{{ $key | humanize }}</div>
+      <div class="project-meta-value">{{ $value }}</div>
+    </div>
+    {{- end }}
+  </div>
+</div>
+{{- end }}
+
+{{/* Software information */}}
+{{- with $page.Params.software_info }}
+<div class="project-meta-section">
+  <div class="project-meta-category">Software information</div>
+  <div class="project-meta-details">
+    {{- range $key, $value := . }}
+    <div class="project-meta-row">
+      <div class="project-meta-label">{{ $key | humanize }}</div>
+      <div class="project-meta-value">
+        {{- if reflect.IsSlice $value }}
+          {{ delimit $value ", " }}
+        {{- else }}
+          {{ $value }}
+        {{- end }}
+      </div>
+    </div>
+    {{- end }}
+  </div>
+</div>
+{{- end }}
+
+{{/* External links */}}
+{{- with $page.Params.links }}
 <div class="project-resources">
   {{- range . }}
-    <a href="{{ .url }}" target="_blank" rel="noopener">
-      {{ .name }} →
-    </a>
+  <a href="{{ .url }}" target="_blank" rel="noopener">{{ .name }} →</a>
   {{- end }}
 </div>
 {{- end }}
