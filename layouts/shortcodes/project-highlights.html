@@ -1,0 +1,21 @@
+{{ $p := .Page.Params }}
+
+<div class="project-highlights">
+
+  {{ with $p.project_status }}
+    <span class="project-status">
+      {{ . | humanize }}
+    </span>
+  {{ end }}
+
+  {{/* Select information according to project type */}}
+
+  {{ $info := $p.project_info }}
+
+  {{ if eq $p.project_type "observational" }}
+    {{ $info = $p.observing_info }}
+  {{ else if eq $p.project_type "software" }}
+    {{ $info = $p.software_info }}
+  {{ end }}
+
+  {{ with $info }}

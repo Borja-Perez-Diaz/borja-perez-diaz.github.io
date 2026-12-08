@@ -76,7 +76,7 @@ links:
   url: https://arxiv.org/abs/2512.08490v2
 - name: SciX (ADS)
   url: https://scixplorer.org/abs/2026OJAp....960281C
-- name: journ
+- name: journal
   url: https://astro.theoj.org/article/160281-investigating-ionising-sources-and-the-complex-interstellar-medium-of-ghz2-at-z-12-3
 image:
   caption: '2D and extracted 1D JWST/NIRSpec PRISM/CLEAR spectrum of GHZ2.'
