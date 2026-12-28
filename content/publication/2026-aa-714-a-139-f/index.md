@@ -2,7 +2,7 @@
 title: 'Wild is the wind from low-luminosity AGN: A jet-driven gas bubble blowing out a massive CO-dark outflow in ESO 420-G13'
 authors:
 - Juan A. Fernández-Ontiveros
-- Luigi Spinogilio
+- Luigi Spinoglio
 - Miguel Pereira-Santaella
 - Antonio Hernán-Caballero
 - Evanthia Hatziminaoglou
