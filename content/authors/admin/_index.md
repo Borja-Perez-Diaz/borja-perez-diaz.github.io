@@ -1,6 +1,6 @@
 ---
 # Display name
-title: Dr. Borja Pérez-Díaz
+title: Borja Pérez-Díaz
 
 # Name pronunciation (optional)
 # name_pronunciation: Chien Shiung Wu
