@@ -1,0 +1,31 @@
+{{/* Short author list for publication listings (overrides the HugoBlox partial).
+     Shows the first 4 authors, the highlighted author (highlight_name: true)
+     and the last author, with [...] wherever names are skipped.
+     Article pages use a different template and still show everyone. */}}
+
+{{- $first := 4 -}}
+{{- if .Param "authors" -}}
+  {{- $authors := .GetTerms "authors" -}}
+  {{- $last := sub (len $authors) 1 -}}
+  {{- $prev := -1 -}}
+  {{- range $index, $value := $authors -}}
+    {{- $highlight := .Page.Params.highlight_name | default false -}}
+    {{- if or (lt $index $first) (eq $index $last) $highlight -}}
+      {{- if gt $index 0 }}, {{ end -}}
+      {{- if gt $index (add $prev 1) }}[...], {{ end -}}
+      <span {{ if $highlight }}class="font-bold"{{ end }}>
+        {{- if .RelPermalink -}}
+          <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+        {{- else -}}
+          {{ .LinkTitle }}
+        {{- end -}}
+      </span>
+      {{- if isset $.Params "author_notes" -}}
+        {{- with index $.Params.author_notes $index -}}
+          <i class="author-notes fas fa-info-circle" data-toggle="tooltip" title="{{ . }}"></i>
+        {{- end -}}
+      {{- end -}}
+      {{- $prev = $index -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}

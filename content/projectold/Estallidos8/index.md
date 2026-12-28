@@ -5,10 +5,12 @@ date: 2023-09-01
 summary: "A coordinated research project studying the formation and evolution of starbursts and their impact on galaxies."
 
 tags:
-  - Star formation
-  - Galaxy evolution
-  - Stellar feedback
-  - Photoionization
+  - "Collaboration: Estallidos"
+  - "Galaxies: star formation"
+  - "Galaxies: evolution"
+  - "Galaxies: abundances"
+  - "Galaxies: stellar feedback"
+  - "Methods: photoionization models"
 
 project_type: collaboration
 project_status: current

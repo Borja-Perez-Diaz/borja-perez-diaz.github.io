@@ -1,10 +1,11 @@
 ---
 title: DAJE
-date: 2023-09-15
+date: 2026-09-01
 
 summary: "Deep Amplified JWST Experiment."
 
 tags:
+  - "Collaboration: DAJE"
   - "High-z: reionization"
   - "High-z: galaxies"
   - "High-z: abundances"

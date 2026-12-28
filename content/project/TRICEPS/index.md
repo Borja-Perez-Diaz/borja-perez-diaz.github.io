@@ -1,14 +1,16 @@
 ---
 title: TRICEPS
-date: 2023-09-15
+date: 2025-09-15
 
 summary: "Tracing Rotation with Ionized Carbon in Early Primeval Systems."
 
 tags:
-  - Star formation
-  - Galaxy evolution
-  - Mass profiles
-  - Dark Matter
+  - "Collaboration: TRICEPS"
+  - "Galaxies: star formation"
+  - "Galaxies: evolution"
+  - "Galaxies: mass profiles"
+  - "High-z: star formation"
+  - "Cosmology: Dark Matter"
 
 project_type: collaboration
 project_status: current
